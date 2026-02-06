@@ -1,2 +1,2 @@
 # physics
-easy to understand
+quantum computing based on python compiler
