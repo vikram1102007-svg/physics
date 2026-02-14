@@ -1,4 +1,4 @@
-# physics
+# quantum sumalitor
 #quantum computing based on python compiler
 """
 quantum_brackets_blocks.py
