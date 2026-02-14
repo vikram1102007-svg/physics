@@ -1,5 +1,5 @@
 # quantum sumalitor
-#quantum computing based on python compiler
+#"Interactive 2-qubit quantum computing simulator"
 """
 quantum_brackets_blocks.py
 
